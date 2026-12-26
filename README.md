@@ -1,6 +1,10 @@
+[![Open Orbitals — a luminous peach and violet 3d orbital](orbitals-1800.webp)](https://ayzonsmoke.github.io/Orbitals/)
+
 # Orbitals
 
-Open **[Orbitals.html](Orbitals.html)** in a modern browser. This single file works offline. No installation, sign-in or server is required.
+**[Launch Orbitals in your browser](https://ayzonsmoke.github.io/Orbitals/)** · [Download the offline edition](https://github.com/ayzonsmoke/Orbitals/raw/refs/heads/main/Orbitals.html)
+
+Rotate all 30 hydrogen orbitals through the fourth shell, reveal their nodes and compare probability clouds. Works on phones and desktops without an account. For offline use, open the downloaded HTML file in a modern browser.
 
 ## Three things to try
 
