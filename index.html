@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090a12"><meta name="description" content="Rotate 30 hydrogen orbitals, reveal nodal surfaces, simulate electron detections and practise electron configurations."><title>Orbitals · Interactive atomic lab</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><svg viewBox="-22 -22 44 44"><g fill="none" stroke="currentColor" stroke-width="1.55"><ellipse rx="20" ry="8" transform="rotate(-38)"/><ellipse rx="20" ry="8" transform="rotate(38)"/><ellipse rx="20" ry="8" transform="rotate(90)"/></g><circle r="3" fill="currentColor"/></svg>Orbitals</div>
+<nav><button data-mode="explore">Explorer</button><button data-mode="lab">Experiments</button><button data-mode="build">Atom Builder</button><button data-mode="quiz">Challenges</button></nav>
+<div class="end"><button id="guide" data-i="book">Field guide</button><button id="full" data-i="full" title="Full screen"></button></div></header>
+<main id="explore">
+<div id="sky"></div>
+<div id="space" aria-label="Three-dimensional orbital. Drag to rotate, scroll to zoom, or use arrow keys." tabindex="0"><canvas id="axes"></canvas><canvas id="haze"></canvas><canvas id="cloud"></canvas><div id="core"></div></div>
+<section id="info"></section>
+<div id="phase"><button id="phaseHelp" title="What is phase?"><i></i>Positive phase <i></i>Negative phase</button><button id="nodeKey" onclick="analysisPanel()" hidden></button></div>
+<div id="tools"><button id="spin" data-i="rotate" title="Auto-rotate"></button><button id="slice" data-i="slice" title="Cross section"></button><button id="nodes" data-i="nodes" title="Show nodal surfaces"></button><button id="axis" data-i="axis" title="Toggle axes"></button><hr><button id="plus" data-i="plus" title="Zoom in"></button><button id="minus" data-i="minus" title="Zoom out"></button><button id="reset" data-i="reset" title="Reset view"></button></div>
+<div id="hint"></div><div id="cut"></div>
+<footer><button id="library" data-i="grid">Library</button><button id="prev" data-i="left" title="Previous orbital"></button><div id="strip"></div><button id="next" data-i="right" title="Next orbital"></button></footer>
+</main>
+<main id="lab" hidden></main>
+<main id="build" hidden></main>
+<dialog><div id="sheet"></div><button id="close" data-i="close" title="Close"></button></dialog>
+<script src="cloud.js"></script><script src="nodes.js"></script><script src="app.js"></script><script src="activities.js"></script>
+<script src="lab.js"></script></body></html>
